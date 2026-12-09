@@ -1,0 +1,189 @@
+[
+  {
+    "input": "2 roti aur ek katori dal khayi lunch mein",
+    "output": {
+      "meal": "lunch",
+      "items": [
+        {
+          "food": "roti",
+          "quantity": 2,
+          "unit": "piece"
+        },
+        {
+          "food": "dal",
+          "quantity": 1,
+          "unit": "katori"
+        }
+      ],
+      "needs_review": false
+    }
+  },
+  {
+    "input": "Breakfast: poha 1 plate + chai without sugar",
+    "output": {
+      "meal": "breakfast",
+      "items": [
+        {
+          "food": "poha",
+          "quantity": 1,
+          "unit": "plate"
+        },
+        {
+          "food": "chai",
+          "quantity": null,
+          "unit": null,
+          "note": "no sugar"
+        }
+      ],
+      "needs_review": true
+    }
+  },
+  {
+    "input": "maine aaj subah 2 ande ka omelette khaya",
+    "output": {
+      "meal": "breakfast",
+      "items": [
+        {
+          "food": "omelette",
+          "quantity": 2,
+          "unit": "egg"
+        }
+      ],
+      "needs_review": false
+    }
+  },
+  {
+    "input": "dinner me thoda chawal, rajma aur salad",
+    "output": {
+      "meal": "dinner",
+      "items": [
+        {
+          "food": "rice",
+          "quantity": null,
+          "unit": null,
+          "note": "small amount"
+        },
+        {
+          "food": "rajma",
+          "quantity": null,
+          "unit": null
+        },
+        {
+          "food": "salad",
+          "quantity": null,
+          "unit": null
+        }
+      ],
+      "needs_review": true
+    }
+  },
+  {
+    "input": "ek glass doodh haldi wala raat ko",
+    "output": {
+      "meal": "dinner",
+      "items": [
+        {
+          "food": "turmeric milk",
+          "quantity": 1,
+          "unit": "glass"
+        }
+      ],
+      "needs_review": false
+    }
+  },
+  {
+    "input": "2 idli sambar and 1 coconut chutney",
+    "output": {
+      "meal": null,
+      "items": [
+        {
+          "food": "idli",
+          "quantity": 2,
+          "unit": "piece"
+        },
+        {
+          "food": "sambar",
+          "quantity": null,
+          "unit": null
+        },
+        {
+          "food": "coconut chutney",
+          "quantity": 1,
+          "unit": "serving"
+        }
+      ],
+      "needs_review": true
+    }
+  },
+  {
+    "input": "शाम को एक कटोरी भुने चने खाए",
+    "output": {
+      "meal": "snack",
+      "items": [
+        {
+          "food": "roasted chana",
+          "quantity": 1,
+          "unit": "katori"
+        }
+      ],
+      "needs_review": false
+    }
+  },
+  {
+    "input": "lunch - 3 chapati, aloo gobhi sabzi, 1 bowl curd",
+    "output": {
+      "meal": "lunch",
+      "items": [
+        {
+          "food": "roti",
+          "quantity": 3,
+          "unit": "piece"
+        },
+        {
+          "food": "aloo gobhi",
+          "quantity": null,
+          "unit": null
+        },
+        {
+          "food": "curd",
+          "quantity": 1,
+          "unit": "bowl"
+        }
+      ],
+      "needs_review": true
+    }
+  },
+  {
+    "input": "ate a banana and 5 almonds at 11",
+    "output": {
+      "meal": "snack",
+      "items": [
+        {
+          "food": "banana",
+          "quantity": 1,
+          "unit": "piece"
+        },
+        {
+          "food": "almonds",
+          "quantity": 5,
+          "unit": "piece"
+        }
+      ],
+      "needs_review": false
+    }
+  },
+  {
+    "input": "aaj kuch nahi khaya bas 2 cup chai pi",
+    "output": {
+      "meal": null,
+      "items": [
+        {
+          "food": "chai",
+          "quantity": 2,
+          "unit": "cup"
+        }
+      ],
+      "needs_review": true
+    }
+  }
+]
